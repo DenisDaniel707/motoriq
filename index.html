@@ -22,11 +22,11 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="home.css">
-<script>if(/^ro\b/i.test(navigator.language||'')&&!/[?&]lang=en\b/.test(location.search))location.replace('ro/');</script>
+<script>if(/^ro\b/i.test(navigator.language||'')&&!/[?&]lang=en\b/.test(location.search)&&document.referrer.indexOf(location.origin+'/')!==0)location.replace('ro/');</script>
 </head>
 <body>
 <header class="wrap bar">
-  <a class="brand" href="./?lang=en"><img src="icon.png" alt="" width="34" height="34">MotorIQ Garage</a>
+  <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34">MotorIQ Garage</a>
   <a class="lang" href="ro/" hreflang="ro" lang="ro">Română</a>
 </header>
 <main class="wrap">

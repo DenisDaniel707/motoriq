@@ -1,5 +1,5 @@
-/* The front page of motoriqgarage.com, in the app's own look (public/index.html): dark and calm, the system
-   font in sentence case, corners from one scale, one flat orange. The privacy and support pages use views/site.css. */
+/* motoriqgarage.com in the app's own look (public/index.html): dark and calm, the system font in sentence
+   case, corners from one scale, one flat orange. The front page first, then the privacy and support pages (.doc). */
 :root{
   --bg:#0E0F12; --card:#1A1C21; --line:rgba(255,255,255,.08);
   --fg:#F2F3F5; --fg2:rgba(235,237,242,.7); --hot:#F2662E; --hot2:#FF8B5E;
@@ -79,6 +79,19 @@ footer::before{content:"";display:block;height:1px;margin-bottom:28px;background
 footer nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin:0 0 16px}
 footer nav a{padding:8px 0;text-decoration:none;font-weight:600;font-size:1rem}
 footer p{max-width:62em;margin-top:8px;font-size:.85rem;line-height:1.5}
+
+/* privacy and support: the same bar and footer round one column of text */
+.doc .wrap{max-width:calc(700px + 2*var(--pad))}
+.doc main{padding-top:clamp(20px,4vw,44px)}
+.doc h1{font-size:clamp(2.4rem,6vw,3.4rem)}
+.doc .lede{margin-top:14px;font-size:1.12rem}
+.doc section{margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.doc h2{font-size:1.45rem;line-height:1.25;letter-spacing:-.014em}
+.doc h3{margin-top:26px;font-size:1.06rem;line-height:1.4;letter-spacing:-.005em}
+.doc section p{margin-top:10px;overflow-wrap:break-word}
+.doc h3 + p{margin-top:4px}
+.doc main a{color:var(--hot2);text-underline-offset:.18em}
+.doc footer a[aria-current]{color:var(--fg2)}
 
 @media (max-width:860px){
   .hero,.car{grid-template-columns:minmax(0,1fr)}
