@@ -59,7 +59,20 @@ h3{font-size:1.25rem;font-weight:600;line-height:1.25;letter-spacing:-.012em}
 .tag.pro{background:#452B24;color:#FFB089}
 
 .roads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
-.roads .phone:first-child{grid-column:1/-1}
+.roads{row-gap:28px}
+figure{margin:0}
+figcaption{margin-top:12px;font-size:1rem;font-weight:600;text-align:center}
+.crash{margin-top:36px;background:var(--card);border-radius:var(--r-card);overflow:hidden}
+.crash img{width:100%}
+.crash div{padding:24px 28px 28px}
+.crash p{margin-top:6px}
+
+/* the parts and the bulbs: words, then two phones */
+.fit{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:24px}
+.fit > div:first-child{padding-right:clamp(0px,3vw,40px)}
+.fit .tag{display:inline-block}
+.fit .phone{width:272px}
+.fit .phone:last-child{margin-top:72px}
 
 .car{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(40px,8vw,112px)}
 .car .phone{width:304px}
@@ -98,11 +111,18 @@ footer p{max-width:62em;margin-top:8px;font-size:.85rem;line-height:1.5}
   .hero .phone,.car .phone{width:min(100%,300px);margin:0 auto}
   .car > div:last-child{order:-1}
   .three,.plans{grid-template-columns:minmax(0,1fr)}
+  .fit{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 14px}
+  .fit > div:first-child{grid-column:1/-1;padding:0}
+  .fit .phone{width:100%;max-width:272px;border-width:clamp(4px,1.4vw,8px);border-radius:clamp(24px,7.5vw,46px)}
+  .fit .phone img{border-radius:clamp(20px,6.2vw,38px)}
+  .fit .phone:nth-child(2){justify-self:end}
+  .fit .phone:last-child{margin-top:0}
 }
 @media (max-width:480px){
   .get{flex-direction:column}
   .store{width:100%}
   .plan{padding:24px 22px}
-  .roads{gap:12px}
+  .roads{grid-template-columns:minmax(0,1fr);gap:22px}
+  .crash div{padding:20px 22px 24px}
 }
 @media (prefers-reduced-motion:reduce){a.store{transition:none}a.store:active{transform:none}}
